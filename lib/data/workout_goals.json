@@ -1,0 +1,116 @@
+{
+  "goals": [
+    {
+      "day": "Monday",
+      "name": "Chest Day",
+      "target": "Pectoral Expansion",
+      "completed": false,
+      "id": "goal_user_1779119123008_0",
+      "user_id": "user_1779119123008"
+    },
+    {
+      "day": "Tuesday",
+      "name": "Back Day",
+      "target": "V-Taper Protocol",
+      "completed": false,
+      "id": "goal_user_1779119123008_1",
+      "user_id": "user_1779119123008"
+    },
+    {
+      "day": "Wednesday",
+      "name": "Shoulder Day",
+      "target": "Boulder Delt Sync",
+      "completed": false,
+      "id": "goal_user_1779119123008_2",
+      "user_id": "user_1779119123008"
+    },
+    {
+      "day": "Thursday",
+      "name": "Legs Day",
+      "target": "Lower System Load",
+      "completed": false,
+      "id": "goal_user_1779119123008_3",
+      "user_id": "user_1779119123008"
+    },
+    {
+      "day": "Friday",
+      "name": "Rest Day",
+      "target": "Neural Recovery (Off)",
+      "completed": false,
+      "id": "goal_user_1779119123008_4",
+      "user_id": "user_1779119123008"
+    },
+    {
+      "day": "Saturday",
+      "name": "Arm Day",
+      "target": "Biceps & Triceps",
+      "completed": false,
+      "id": "goal_user_1779119123008_5",
+      "user_id": "user_1779119123008"
+    },
+    {
+      "day": "Sunday",
+      "name": "ABS & Wrist",
+      "target": "Core & Forearm Protocol",
+      "completed": false,
+      "id": "goal_user_1779119123008_6",
+      "user_id": "user_1779119123008"
+    },
+    {
+      "day": "Monday",
+      "name": "Chest Day",
+      "target": "Pectoral Expansion",
+      "completed": false,
+      "id": "goal_user_1781399728088_0",
+      "user_id": "user_1781399728088"
+    },
+    {
+      "day": "Tuesday",
+      "name": "Back Day",
+      "target": "V-Taper Protocol",
+      "completed": false,
+      "id": "goal_user_1781399728088_1",
+      "user_id": "user_1781399728088"
+    },
+    {
+      "day": "Wednesday",
+      "name": "Shoulder Day",
+      "target": "Boulder Delt Sync",
+      "completed": false,
+      "id": "goal_user_1781399728088_2",
+      "user_id": "user_1781399728088"
+    },
+    {
+      "day": "Thursday",
+      "name": "Legs Day",
+      "target": "Lower System Load",
+      "completed": false,
+      "id": "goal_user_1781399728088_3",
+      "user_id": "user_1781399728088"
+    },
+    {
+      "day": "Friday",
+      "name": "Rest Day",
+      "target": "Neural Recovery (Off)",
+      "completed": false,
+      "id": "goal_user_1781399728088_4",
+      "user_id": "user_1781399728088"
+    },
+    {
+      "day": "Saturday",
+      "name": "Arm Day",
+      "target": "Biceps & Triceps",
+      "completed": false,
+      "id": "goal_user_1781399728088_5",
+      "user_id": "user_1781399728088"
+    },
+    {
+      "day": "Sunday",
+      "name": "ABS & Wrist",
+      "target": "Core & Forearm Protocol",
+      "completed": false,
+      "id": "goal_user_1781399728088_6",
+      "user_id": "user_1781399728088"
+    }
+  ]
+}

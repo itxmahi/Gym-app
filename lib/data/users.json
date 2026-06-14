@@ -1,0 +1,80 @@
+{
+  "users": [
+    {
+      "id": "coach_01",
+      "email": "coach@aesthetiq.com",
+      "password": "password123",
+      "name": "Arham Coach",
+      "role": "coach",
+      "experience": "10 Years",
+      "specialization": "Hypertrophy",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Arham"
+    },
+    {
+      "id": "client_01",
+      "email": "user@aesthetiq.com",
+      "password": "password123",
+      "name": "Zubair Client",
+      "role": "user",
+      "goal": "Fat Loss",
+      "xp": 45000,
+      "level": 9,
+      "consistency": 95,
+      "tier": "Diamond",
+      "phase": 2,
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Zubair"
+    },
+    {
+      "id": "rival_01",
+      "name": "KRATOS_99",
+      "points": 52000,
+      "consistency": 104,
+      "tier": "Conqueror",
+      "phase": 1,
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Kratos"
+    },
+    {
+      "id": "rival_02",
+      "name": "LARA_C_FORCE",
+      "points": 48500,
+      "consistency": 97,
+      "tier": "Diamond",
+      "phase": 4,
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Lara"
+    },
+    {
+      "id": "rival_03",
+      "name": "SHADOW_WALKER",
+      "points": 32000,
+      "consistency": 64,
+      "tier": "Gold",
+      "phase": 1,
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Shadow"
+    },
+    {
+      "id": "rival_04",
+      "name": "CYBER_ELITE",
+      "points": 21000,
+      "consistency": 42,
+      "tier": "Silver",
+      "phase": 3,
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Cyber"
+    },
+    {
+      "id": "user_1779119123008",
+      "email": "umairbinsaif130250@gmail.com",
+      "password": "12345",
+      "name": "umair",
+      "role": "user",
+      "createdAt": "2026-05-18T15:45:23.009Z"
+    },
+    {
+      "id": "user_1781399728088",
+      "email": "swdevil290@gmail.com",
+      "password": "••••••••",
+      "name": "jhanzaib",
+      "role": "user",
+      "createdAt": "2026-06-14T01:15:28.089Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "evolution_hub": {
+    "total_xp": 45000,
+    "current_level": 9,
+    "next_level_xp": 50000,
+    "consistency_streak": 95,
+    "medals_unlocked": [
+      { "name": "Iron Initiate", "icon": "🥉", "day": 50, "status": "unlocked" },
+      { "name": "Silver Spirit", "icon": "🥈", "day": 100, "status": "locked" }
+    ],
+    "hall_of_honour": [
+      { "achievement": "Titan Killer", "date": "2026-03-24", "medal": "🥇" },
+      { "achievement": "Metabolic Master", "date": "2026-03-15", "medal": "💎" }
+    ]
+  },
+  "protocols": [
+    {
+      "id": "w_01",
+      "title": "Titan Hypertrophy",
+      "muscle_group": "Chest",
+      "intensity": "Elite",
+      "sets": "4x12",
+      "reps": "12-15",
+      "xp": 500,
+      "exercises": ["Incline DB Press", "Cable Flyes", "Weighted Dips"]
+    },
+    {
+      "id": "w_02",
+      "title": "Shield Back Proto",
+      "muscle_group": "Back",
+      "intensity": "High",
+      "sets": "5x10",
+      "reps": "8-12",
+      "xp": 450,
+      "exercises": ["Lat Pulldowns", "Meadows Row", "Rack Pulls"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "target_macros": { "protein": 220, "carbs": 180, "fats": 65, "calories": 2500 },
+  "meals": [
+    { "time": "08:00 AM", "name": "Titan Morning", "content": "100g Oats, 6 Egg Whites, 1 Whole Egg, Blueberries", "protein": 45, "carbs": 60, "fats": 12 },
+    { "time": "01:00 PM", "name": "Protocol Lunch", "content": "200g Lean Chicken, 150g Basmati Rice, Steamed Asparagus", "protein": 60, "carbs": 45, "fats": 8 },
+    { "time": "05:00 PM", "name": "Anabolic Window", "content": "2 Scoops Whey, 1 Banana, 30g Almonds", "protein": 54, "carbs": 30, "fats": 15 },
+    { "time": "09:00 PM", "name": "Night Suppression", "content": "150g White Fish, 200g Greens, 1 tbsp Olive Oil", "protein": 40, "carbs": 10, "fats": 14 }
+  ],
+  "precision_matrix": {
+     "average_daily_precision": 92,
+     "metabolic_efficiency": "98%",
+     "hydration_sync": "Optimal"
+  }
+}
